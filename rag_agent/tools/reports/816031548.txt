@@ -1,0 +1,72 @@
+816031548
+Computer Science
+Admit term: 2021/2022 Semester I
+Page #: 26
+GPA: 2.74
+Last Cumm. GPA: 2.98
+
+Courses passed in grid order, COMP 1600, COMP 1601, FOUN 1101, PHYS 1221, PHYS 1222, COMP 1602, COMP 1603, FOUN 1210, PHYS 1223, PHYS 1224, COMP 2602, COMP 2605, COMP 2611, COMP 2603, COMP 2604, COMP 2606, INFO 2604, PHYS 2402, COMP 3603, COMP 3607, COMP 3613, COMP 3609, INFO 3606, INFO 3611, PHYS 3202, AGEX 3004, COMP 2601, ENTR 2000, INFO 3605, FOUN 1105, FOUN 1301, FSTF 2000
+Total Credits: 96 /93
+
+Level 1 Core Status : 12/12
+COMP 1603 3.00  79 A- 2021/2022 Semester II
+COMP 1602 3.00  68 B  2021/2022 Semester II
+COMP 1601 3.00  68 B  /
+COMP 1600 3.00  55 C+ /
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+PHYS 1224 3.00  71 B+ 2021/2022 Semester II
+PHYS 1223 3.00  63 B- 2021/2022 Semester II
+FOUN 1210 3.00  75 A- 2021/2022 Semester II
+
+Outstanding credits: 0
+
+Level 1 Core - Math 1115 Status : 3/3
+PHYS 1222 3.00  53 C  /
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  56 C+ 2024/2025 Semester II
+FOUN 1105 3.00  69 B  2024/2025 Semester II
+FOUN 1101 3.00  75 A- /
+
+Outstanding credits: 0
+
+Advanced Core (COMP) Status : 18/18
+COMP 2601 3.00  61 B- 2024/2025 Semester I
+COMP 2604 3.00  64 B- 2022/2023 Semester II
+COMP 2603 3.00  71 B+ 2022/2023 Semester II
+COMP 2611 3.00  72 B+ 2022/2023 Semester I
+COMP 2605 3.00  63 B- 2022/2023 Semester I
+COMP 2602 3.00  62 B- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3605 3.00  65 B  2024/2025 Semester I
+INFO 3611 3.00  92 A+ 2023/2024 Semester II
+INFO 3606 3.00  76 A- 2023/2024 Semester II
+COMP 3609 3.00  72 B+ 2023/2024 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+FSTF 2000 3.00  76 A- 2024/2025 Summer
+ENTR 2000 3.00  80 A  2024/2025 Semester I
+AGEX 3004 3.00  64 B- 2024/2025 Semester I
+PHYS 3202 3.00  72 B+ 2023/2024 Semester II
+COMP 3613 3.00  75 A- 2023/2024 Semester I
+COMP 3607 3.00  81 A  2023/2024 Semester I
+COMP 3603 3.00  65 B  2023/2024 Semester I
+PHYS 2402 3.00  66 B  2022/2023 Semester II
+INFO 2604 3.00  53 C  2022/2023 Semester II
+COMP 2606 3.00  70 B+ 2022/2023 Semester II
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+PHYS 1221 3.00

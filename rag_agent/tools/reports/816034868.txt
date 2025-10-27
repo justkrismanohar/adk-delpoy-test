@@ -1,0 +1,59 @@
+816034868
+Computer Science
+Admit term: 2024/2025 Semester II
+Page #: 319
+GPA: 2.1
+Last Cumm. GPA: 2.23
+
+Courses passed in grid order, COMP 1600, COMP 1601, COMP 1602, COMP 1603, COMP 2601, COMP 2602, COMP 2603, COMP 2604, FOUN 1101, FOUN 1105, FREN 1009, INFO 1601, COMP 2611
+Total Credits: 39 /93
+
+Level 1 Core Status : 12/12
+COMP 1603 3.00   0 EC 2024/2025 Semester II
+COMP 1602 3.00   0 EC 2024/2025 Semester II
+COMP 1601 3.00   0 EC 2024/2025 Semester II
+COMP 1600 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 6/9
+INFO 1601 3.00   0 EC 2024/2025 Semester II
+FREN 1009 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 3 FROM 
+ANY ANY_LVL1
+
+Level 1 Elective - Math 1115 Status : 0/3
+
+Outstanding credits: 3 FROM 
+MATH 1115
+ANY ANY_LVL1
+
+Foundations Status : 6/9
+FOUN 1105 3.00  74 B+ 2024/2025 Semester II
+FOUN 1101 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 3 FROM 
+FOUN 1301
+
+Advanced Core (COMP) Status : 15/18
+COMP 2611 3.00  56 C+ 2024/2025 Summer
+COMP 2604 3.00  50 C  2024/2025 Semester II
+COMP 2603 3.00  51 C  2024/2025 Semester II
+COMP 2602 3.00   0 EC 2024/2025 Semester II
+COMP 2601 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 3 FROM 
+COMP 2605
+
+Advanced Electives (COMP, INFO, or MATH) Status : 0/12
+
+Outstanding credits: 12 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 0/30
+
+Outstanding credits: 30 FROM 
+ANY ANY_ADV

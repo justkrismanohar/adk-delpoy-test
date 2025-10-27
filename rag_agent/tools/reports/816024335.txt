@@ -1,0 +1,72 @@
+816024335
+Information Technology
+Admit term: 2020/2021 Semester I
+Page #: 440
+GPA: 2.68
+Last Cumm. GPA: 2.28
+
+Courses passed in grid order, COMP 1601, FOUN 1101, HUEC 1003, INFO 1600, FILM 1101, FOUN 1301, INFO 1601, MGMT 1001, COMP 2605, ECON 1001, INFO 2601, INFO 2603, ENTR 1001, INFO 2602, ENTR 2003, INFO 2605, INFO 3600, INFO 2600, INFO 3606, INFO 3611, INFO 3608, COMP 1602, COMS 2101, ENTR 2000, INFO 3605, ENTR 2001, ENTR 2002, HUEC 2009, INFO 2604, FOUN 1105, FSTF 2000, FSTF 3000
+Total Credits: 96 /93
+
+Level 1 Core Status : 12/12
+COMP 1602 3.00  50 C  2023/2024 Summer
+INFO 1601 3.00  68 B  2020/2021 Semester II
+INFO 1600 3.00  72 B+ 2020/2021 Semester I
+COMP 1601 3.00  56 C+ 2020/2021 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+ENTR 1001 3.00  61 B- 2021/2022 Semester II
+ECON 1001 3.00  60 B- 2021/2022 Semester I
+MGMT 1001 3.00  73 B+ 2020/2021 Semester II
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+FILM 1101 3.00  54 C  2020/2021 Semester II
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1105 3.00  62 B- 2024/2025 Summer
+FOUN 1301 3.00  75 A- 2020/2021 Semester II
+FOUN 1101 3.00  67 B  2020/2021 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (INFO) Status : 18/18
+INFO 2604 3.00  52 C  2024/2025 Semester II
+INFO 2600 3.00  54 C  2022/2023 Semester II
+INFO 2602 3.00  53 C  2021/2022 Semester II
+INFO 2603 3.00  62 B- 2021/2022 Semester I
+INFO 2601 3.00  50 C  2021/2022 Semester I
+COMP 2605 3.00  65 B  2021/2022 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3605 3.00  70 B+ 2024/2025 Semester I
+INFO 3608 3.00  81 A  2023/2024 Semester II
+INFO 3611 3.00  72 B+ 2022/2023 Semester II
+INFO 3606 3.00  69 B  2022/2023 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+FSTF 3000 3.00  80 A  2024/2025 Summer
+FSTF 2000 3.00  85 A  2024/2025 Summer
+HUEC 2009 3.00  61 B- 2024/2025 Semester II
+ENTR 2002 3.00  75 A- 2024/2025 Semester II
+ENTR 2001 3.00  70 B+ 2024/2025 Semester II
+ENTR 2000 3.00  82 A  2024/2025 Semester I
+COMS 2101 3.00  68 B  2024/2025 Semester I
+INFO 3600 3.00  53 C  2022/2023 Semester I
+INFO 2605 3.00  72 B+ 2022/2023 Semester I
+ENTR 2003 3.00  66 B  2022/2023 Semester I
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+HUEC 1003 3.00

@@ -1,0 +1,74 @@
+816042751
+Computer Science with Management
+Admit term: 2023/2024 Semester I
+Page #: 3
+GPA: 3.16
+Last Cumm. GPA: 2.91
+
+Courses passed in grid order, COMP 1600, FOUN 1101, ACCT 1003, COMP 1602, COMP 1603, ECON 1002, FOUN 1105, ACCT 1002, COMP 1601, COMP 2601, COMP 2602, COMP 2605, COMP 2611, MGMT 2021, COMP 2603, COMP 2604, COMP 2606, FOUN 1301, MGMT 2008, ECON 1001, MGMT 2023
+Total Credits: 63 /93
+
+Level 1 Core Status : 24/24
+ECON 1001 3.00  80 A  2024/2025 Summer
+COMP 1601 3.00  70 B+ 2023/2024 Summer
+ACCT 1002 3.00  82 A  2023/2024 Summer
+ECON 1002 3.00  70 B+ 2023/2024 Semester II
+COMP 1603 3.00  50 C  2023/2024 Semester II
+COMP 1602 3.00  65 B  2023/2024 Semester II
+ACCT 1003 3.00  61 B- 2023/2024 Semester II
+COMP 1600 3.00  52 C  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  62 B- 2024/2025 Semester II
+FOUN 1105 3.00  74 B+ 2023/2024 Semester II
+FOUN 1101 3.00  73 B+ 2023/2024 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP, MGMT, ACCT, MKTG) Status : 24/30
+MGMT 2008 3.00  65 B  2024/2025 Semester II
+COMP 2604 3.00  75 A- 2024/2025 Semester II
+COMP 2603 3.00  58 C+ 2024/2025 Semester II
+MGMT 2021 3.00  71 B+ 2024/2025 Semester I
+COMP 2611 3.00  59 C+ 2024/2025 Semester I
+COMP 2605 3.00  75 A- 2024/2025 Semester I
+COMP 2602 3.00  71 B+ 2024/2025 Semester I
+COMP 2601 3.00  63 B- 2024/2025 Semester I
+
+Outstanding credits: 6 FROM 
+MGMT 2032
+MKTG 2001
+
+Advanced Core (Any 3 MGMT, ACCT, MKTG) Status : 3/3
+MGMT 2023 3.00  84 A  2024/2025 Summer
+
+Outstanding credits: 0
+
+Advanced Electives (COMP or INFO) Status : 0/12
+
+Outstanding credits: 12 FROM 
+COMP 3602
+COMP 3603
+COMP 3605
+COMP 3606
+COMP 3607
+COMP 3612
+INFO 2602
+INFO 2604
+INFO 3606
+INFO 3607
+INFO 3611
+INFO 3609
+INFO 3610
+
+Advanced Electives (Other) Status : 3/15
+COMP 2606 3.00  70 B+ 2024/2025 Semester II
+
+Outstanding credits: 12 FROM 
+COMP ANY_ADV
+ECON ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+MGMT ANY_ADV

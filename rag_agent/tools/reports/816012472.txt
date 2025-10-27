@@ -1,0 +1,53 @@
+816012472
+Mathematics
+Admit term: Programme Level:
+Page #: 361
+GPA: undefined
+Last Cumm. GPA: undefined
+
+Courses passed in grid order, FOUN 1105, FOUN 1301, FSTF 2000
+Total Credits: 9 /93
+
+Level 1 Core Status : 0/13
+
+Outstanding credits: 13 FROM 
+MATH 1142
+MATH 1152
+MATH 1194
+MATH 1141
+MATH 1151
+
+Level 1 Electives Status : 0/11
+
+Outstanding credits: 11 FROM 
+ANY ANY_LVL1
+
+Foundations Status : 6/9
+FOUN 1301 3.00  50 C  2024/2025 Semester II
+FOUN 1105 3.00  65 B  2024/2025 Semester II
+
+Outstanding credits: 3 FROM 
+FOUN 1101
+
+Advanced Core (MATH) Status : 0/24
+
+Outstanding credits: 24 FROM 
+MATH 2270
+MATH 2273
+MATH 2274
+MATH 2276
+MATH 2271
+MATH 2272
+MATH 2275
+MATH 2277
+
+Advanced Core (ANY MATH 3***) Status : 0/6
+
+Outstanding credits: 6 FROM 
+MATH ANY_LVL3
+
+Advanced Electives (Other) Status : 3/30
+FSTF 2000 3.00  84 A  2024/2025 Summer
+
+Outstanding credits: 27 FROM 
+ANY ANY_ADV

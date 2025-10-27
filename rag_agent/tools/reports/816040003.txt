@@ -1,0 +1,63 @@
+816040003
+Information Technology
+Admit term: 2023/2024 Semester I
+Page #: 145
+GPA: 3.18
+Last Cumm. GPA: 3.22
+
+Courses passed in grid order, COMP 1601, FOUN 1101, INFO 1600, MATH 1115, PSYC 1001, COMP 1602, COMP 1603, INFO 1601, MGMT 1001, COMP 2605, INFO 2601, INFO 2603, INFO 2605, MGMT 2008, FOUN 1301, INFO 2600, INFO 2602, INFO 2604, FSTF 3000, MGMT 3017, MGMT 3018
+Total Credits: 63 /93
+
+Level 1 Core Status : 12/12
+INFO 1601 3.00  65 B  2023/2024 Semester II
+COMP 1602 3.00  86 A  2023/2024 Semester II
+INFO 1600 3.00  68 B  2023/2024 Semester I
+COMP 1601 3.00  83 A  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+MGMT 1001 3.00   0 EC 2023/2024 Semester II
+COMP 1603 3.00  87 A  2023/2024 Semester II
+PSYC 1001 3.00  67 B  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+MATH 1115 3.00  73 B+ 2023/2024 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 6/9
+FOUN 1301 3.00  60 B- 2024/2025 Semester II
+FOUN 1101 3.00  81 A  2023/2024 Semester I
+
+Outstanding credits: 3 FROM 
+FOUN 1105
+
+Advanced Core (INFO) Status : 18/18
+INFO 2604 3.00  57 C+ 2024/2025 Semester II
+INFO 2602 3.00  75 A- 2024/2025 Semester II
+INFO 2600 3.00  63 B- 2024/2025 Semester II
+INFO 2603 3.00  80 A  2024/2025 Semester I
+INFO 2601 3.00  71 B+ 2024/2025 Semester I
+COMP 2605 3.00  64 B- 2024/2025 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 3/12
+INFO 2605 3.00  81 A  2024/2025 Semester I
+
+Outstanding credits: 9 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 12/30
+MGMT 3018 3.00  76 A- 2024/2025 Summer
+MGMT 3017 3.00  66 B  2024/2025 Summer
+FSTF 3000 3.00  84 A  2024/2025 Summer
+MGMT 2008 3.00  68 B  2024/2025 Semester I
+
+Outstanding credits: 18 FROM 
+ANY ANY_ADV

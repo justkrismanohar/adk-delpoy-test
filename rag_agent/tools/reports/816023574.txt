@@ -1,0 +1,67 @@
+816023574
+Information Technology
+Admit term: 2022/2023 Semester I
+Page #: 1
+GPA: 2.6
+Last Cumm. GPA: 2.39
+
+Courses passed in grid order, ACCT 1002, FOUN 1101, INFO 1600, MGMT 1001, ACCT 1003, FOUN 1105, FOUN 1301, INFO 1601, ACCT 2014, ACCT 2021, INFO 2603, ACCT 2015, ECON 1003, INFO 2600, COMP 1602, MGMT 2021, INFO 2601, INFO 2605, ACCT 2025, ACCT 3015, INFO 2604, INFO 3608, ACCT 3043, COMP 1601, COMP 2605
+Total Credits: 75 /93
+
+Level 1 Core Status : 12/12
+COMP 1601 3.00  51 C  2024/2025 Summer
+COMP 1602 3.00  51 C  2023/2024 Summer
+INFO 1601 3.00  76 A- 2022/2023 Semester II
+INFO 1600 3.00  57 C+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+ECON 1003 3.00   0 EC 2023/2024 Semester II
+ACCT 1003 3.00  60 B- 2022/2023 Semester II
+MGMT 1001 3.00  81 A  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+ACCT 1002 3.00  57 C+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  60 B- 2022/2023 Semester II
+FOUN 1105 3.00  66 B  2022/2023 Semester II
+FOUN 1101 3.00  56 C+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (INFO) Status : 15/18
+COMP 2605 3.00  50 C  2024/2025 Summer
+INFO 2604 3.00  63 B- 2024/2025 Semester II
+INFO 2601 3.00  80 A  2024/2025 Semester I
+INFO 2600 3.00  72 B+ 2023/2024 Semester II
+INFO 2603 3.00  70 B+ 2023/2024 Semester I
+
+Outstanding credits: 3 FROM 
+INFO 2602
+
+Advanced Electives (COMP, INFO, or MATH) Status : 6/12
+INFO 3608 3.00  85 A  2024/2025 Semester II
+INFO 2605 3.00  65 B  2024/2025 Semester I
+
+Outstanding credits: 6 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 21/30
+ACCT 3043 3.00  65 B  2024/2025 Summer
+ACCT 3015 3.00  76 A- 2024/2025 Semester II
+ACCT 2025 3.00  77 A- 2024/2025 Semester II
+MGMT 2021 3.00  69 B  2023/2024 Summer
+ACCT 2015 3.00  52 C  2023/2024 Semester II
+ACCT 2021 3.00  52 C  2023/2024 Semester I
+ACCT 2014 3.00  50 C  2023/2024 Semester I
+
+Outstanding credits: 9 FROM 
+ANY ANY_ADV

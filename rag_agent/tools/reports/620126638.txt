@@ -1,0 +1,72 @@
+620126638
+Computer Science
+Admit term: 2022/2023 Semester I
+Page #: 242
+GPA: 2.74
+Last Cumm. GPA: 2.74
+
+Courses passed in grid order, COCR 1046, COCR 1047, COMP 2602, INFO 2605, INFO 3600, COMP 2604, COMS 2102, HIST 2807, FSTF 2000, FSTF 3000, PHYS 1002, COMP 3603, COMS 2101, COMS 2201, GEND 3039, GEND 2013, GEND 2025, GEND 3031, COMP 2603, COMP 2611
+Total Credits: 57 /93
+
+Level 1 Core Status : 0/12
+
+Outstanding credits: 12 FROM 
+COMP 1600
+COMP 1601
+COMP 1602
+COMP 1603
+
+Level 1 Electives Status : 6/9
+PHYS 1002 3.00  86 A  2023/2024 Summer
+COCR 1046 2.00  82 P  2022/2023 Semester I
+COCR 1047 1.00  88 P  2022/2023 Semester I
+
+Outstanding credits: 3 FROM 
+ANY ANY_LVL1
+
+Level 1 Elective - Math 1115 Status : 0/3
+
+Outstanding credits: 3 FROM 
+MATH 1115
+ANY ANY_LVL1
+
+Foundations Status : 0/9
+
+Outstanding credits: 9 FROM 
+FOUN 1101
+FOUN 1105
+FOUN 1301
+
+Advanced Core (COMP) Status : 12/18
+COMP 2611 3.00  78 A- 2024/2025 Summer
+COMP 2603 3.00  53 C  2024/2025 Summer
+COMP 2604 3.00  60 B- 2023/2024 Semester II
+COMP 2602 3.00  50 C  2022/2023 Semester I
+
+Outstanding credits: 6 FROM 
+COMP 2601
+COMP 2605
+
+Advanced Electives (COMP, INFO, or MATH) Status : 9/12
+COMP 3603 3.00  70 B+ 2024/2025 Semester I
+INFO 3600 3.00  70 B+ 2023/2024 Semester I
+INFO 2605 3.00  71 B+ 2023/2024 Semester I
+
+Outstanding credits: 3 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 30/30
+GEND 3031 3.00  64 B- 2024/2025 Semester II
+GEND 2025 3.00  85 A  2024/2025 Semester II
+GEND 2013 3.00  80 A  2024/2025 Semester II
+GEND 3039 3.00  71 B+ 2024/2025 Semester I
+COMS 2201 3.00  78 A- 2024/2025 Semester I
+COMS 2101 3.00  80 A  2024/2025 Semester I
+FSTF 3000 3.00  70 B+ 2023/2024 Summer
+FSTF 2000 3.00  73 B+ 2023/2024 Summer
+HIST 2807 3.00  70 B+ 2023/2024 Semester II
+COMS 2102 3.00  71 B+ 2023/2024 Semester II
+
+Outstanding credits: 0

@@ -1,0 +1,68 @@
+816034414
+Computer Science
+Admit term: 2022/2023 Semester I
+Page #: 60
+GPA: 2.46
+Last Cumm. GPA: 2.5
+
+Courses passed in grid order, COMP 1600, COMP 1601, FOUN 1101, COMP 1602, COMP 1603, MATH 1151, MATH 1141, MATH 2250, COMP 2603, COMP 2604, COMP 2606, COMP 2601, COMP 2602, COMP 2611, COMP 2605, MATH 1142, MATH 1152, MATH 2270, MATH 2273, MATH 2274, COMP 3601, COMP 3608, FOUN 1105, INFO 3606, INFO 3611, MATH 2275, MGMT 2012, MGMT 2008, MGMT 3095
+Total Credits: 87 /93
+
+Level 1 Core Status : 12/12
+COMP 1603 3.00  60 B- 2022/2023 Semester II
+COMP 1602 3.00  56 C+ 2022/2023 Semester II
+COMP 1601 3.00  78 A- 2022/2023 Semester I
+COMP 1600 3.00  75 A- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+MATH 1152 3.00  59 C+ 2024/2025 Semester I
+MATH 1142 3.00  62 B- 2024/2025 Semester I
+MATH 1141 3.00  55 C+ 2022/2023 Summer
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+MATH 1151 3.00  59 C+ 2022/2023 Semester II
+
+Outstanding credits: 0
+
+Foundations Status : 6/9
+FOUN 1105 3.00  63 B- 2024/2025 Semester II
+FOUN 1101 3.00  79 A- 2022/2023 Semester I
+
+Outstanding credits: 3 FROM 
+FOUN 1301
+
+Advanced Core (COMP) Status : 18/18
+COMP 2605 3.00  67 B  2024/2025 Semester I
+COMP 2611 3.00  57 C+ 2023/2024 Summer
+COMP 2602 3.00  50 C  2023/2024 Summer
+COMP 2601 3.00  66 B  2023/2024 Summer
+COMP 2604 3.00  55 C+ 2023/2024 Semester II
+COMP 2603 3.00  65 B  2023/2024 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+MATH 2275 3.00  62 B- 2024/2025 Semester II
+INFO 3611 3.00  86 A  2024/2025 Semester II
+INFO 3606 3.00  93 A+ 2024/2025 Semester II
+COMP 3608 3.00  63 B- 2024/2025 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 27/30
+MGMT 3095 3.00  53 C  2024/2025 Summer
+MGMT 2008 3.00  51 C  2024/2025 Summer
+MGMT 2012 3.00  67 B  2024/2025 Semester II
+COMP 3601 3.00  79 A- 2024/2025 Semester II
+MATH 2274 3.00  74 B+ 2024/2025 Semester I
+MATH 2273 3.00  62 B- 2024/2025 Semester I
+MATH 2270 3.00  70 B+ 2024/2025 Semester I
+COMP 2606 3.00  53 C  2023/2024 Semester II
+MATH 2250 3.00  71 B+ 2023/2024 Semester I
+
+Outstanding credits: 3 FROM 
+ANY ANY_ADV

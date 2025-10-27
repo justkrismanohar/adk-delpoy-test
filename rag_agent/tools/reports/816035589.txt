@@ -1,0 +1,71 @@
+816035589
+Computer Science
+Admit term: 2022/2023 Semester I
+Page #: 161
+GPA: 4.02
+Last Cumm. GPA: 3.97
+
+Courses passed in grid order, COMP 1600, COMP 1601, FOUN 1101, MATH 1142, MATH 1152, MATH 1194, COMP 1602, COMP 1603, FOUN 1105, MATH 1141, MATH 1151, COMP 2602, COMP 2611, MATH 2270, MATH 2273, MATH 2274, COMP 2603, COMP 2606, MATH 2272, MATH 2275, MATH 2277, INFO 3610, COMP 2601, MATH 2276, MATH 3274, MATH 3278, COMP 2604, INFO 3604, MATH 2271, COMP 2605, FOUN 1301
+Total Credits: 94 /93
+
+Level 1 Core Status : 12/12
+COMP 1603 3.00 100 A+ 2022/2023 Semester II
+COMP 1602 3.00  88 A  2022/2023 Semester II
+COMP 1601 3.00  99 A+ 2022/2023 Semester I
+COMP 1600 3.00  92 A+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+MATH 1151 3.00  77 A- 2022/2023 Semester II
+MATH 1141 3.00  68 B  2022/2023 Semester II
+MATH 1152 3.00  92 A+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+MATH 1142 3.00  96 A+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  64 B- 2024/2025 Summer
+FOUN 1105 3.00  85 A  2022/2023 Semester II
+FOUN 1101 3.00  76 A- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP) Status : 18/18
+COMP 2605 3.00  90 A+ 2024/2025 Summer
+COMP 2604 3.00  71 B+ 2024/2025 Semester II
+COMP 2601 3.00  84 A  2024/2025 Semester I
+COMP 2603 3.00  92 A+ 2023/2024 Semester II
+COMP 2611 3.00  96 A+ 2023/2024 Semester I
+COMP 2602 3.00  86 A  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3610 6.00  75 A- 2023/2024 Summer
+MATH 2271 3.00  91 A+ 2024/2025 Semester II
+INFO 3604 3.00  86 A  2024/2025 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+MATH 3278 3.00  98 A+ 2024/2025 Semester I
+MATH 3274 3.00  91 A+ 2024/2025 Semester I
+MATH 2276 3.00  90 A+ 2024/2025 Semester I
+MATH 2277 3.00  92 A+ 2023/2024 Semester II
+MATH 2275 3.00  78 A- 2023/2024 Semester II
+MATH 2272 3.00  91 A+ 2023/2024 Semester II
+COMP 2606 3.00  66 B  2023/2024 Semester II
+MATH 2274 3.00  88 A  2023/2024 Semester I
+MATH 2273 3.00  96 A+ 2023/2024 Semester I
+MATH 2270 3.00  80 A  2023/2024 Semester I
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+MATH 1194 1.00

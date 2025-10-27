@@ -1,0 +1,79 @@
+816030891
+Computer Science with Management
+Admit term: 2022/2023 Semester I
+Page #: 5
+GPA: 2.24
+Last Cumm. GPA: 2.4
+
+Courses passed in grid order, ACCT 1002, COMP 1600, COMP 1601, ECON 1001, FOUN 1101, ACCT 1003, ECON 1002, FOUN 1105, COMP 1602, COMP 1603, COMP 2602, COMP 2605, MGMT 2021, COMP 2603, COMP 2606, MKTG 2001, COMP 2611, MGMT 2008, MKTG 3000, COMP 2604, FOUN 1301, MGMT 2012, MGMT 2023
+Total Credits: 69 /93
+
+Level 1 Core Status : 24/24
+COMP 1603 3.00  62 B- 2022/2023 Summer
+COMP 1602 3.00  60 B- 2022/2023 Summer
+ECON 1002 3.00  70 B+ 2022/2023 Semester II
+ACCT 1003 3.00  54 C  2022/2023 Semester II
+ECON 1001 3.00  78 A- 2022/2023 Semester I
+COMP 1601 3.00  68 B  2022/2023 Semester I
+COMP 1600 3.00  68 B  2022/2023 Semester I
+ACCT 1002 3.00  61 B- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  52 C  2024/2025 Semester II
+FOUN 1105 3.00  72 B+ 2022/2023 Semester II
+FOUN 1101 3.00  59 C+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP, MGMT, ACCT, MKTG) Status : 24/30
+COMP 2604 3.00  50 C  2024/2025 Semester II
+MGMT 2008 3.00  73 B+ 2024/2025 Semester I
+COMP 2611 3.00  50 C  2024/2025 Semester I
+MKTG 2001 3.00  59 C+ 2023/2024 Semester II
+COMP 2603 3.00  51 C  2023/2024 Semester II
+MGMT 2021 3.00  55 C+ 2023/2024 Semester I
+COMP 2605 3.00  52 C  2023/2024 Semester I
+COMP 2602 3.00  56 C+ 2023/2024 Semester I
+
+Outstanding credits: 6 FROM 
+COMP 2601
+MGMT 2032
+
+Advanced Core (Any 3 MGMT, ACCT, MKTG) Status : 3/3
+MGMT 2023 3.00  51 C  2024/2025 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (COMP or INFO) Status : 0/12
+
+Outstanding credits: 12 FROM 
+COMP 3602
+COMP 3603
+COMP 3605
+COMP 3606
+COMP 3607
+COMP 3612
+INFO 2602
+INFO 2604
+INFO 3606
+INFO 3607
+INFO 3611
+INFO 3609
+INFO 3610
+
+Advanced Electives (Other) Status : 6/15
+MGMT 2012 3.00  78 A- 2024/2025 Semester II
+COMP 2606 3.00  65 B  2023/2024 Semester II
+
+Outstanding credits: 9 FROM 
+COMP ANY_ADV
+ECON ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+MGMT ANY_ADV
+
+
+Extra Courses: 
+MKTG 3000 3.00

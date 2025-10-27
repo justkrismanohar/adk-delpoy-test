@@ -1,0 +1,72 @@
+816036372
+Computer Science
+Admit term: 2022/2023 Semester I
+Page #: 252
+GPA: 3
+Last Cumm. GPA: 2.96
+
+Courses passed in grid order, COMP 1600, COMP 1601, ECON 1001, FOUN 1101, MGMT 1001, ACCT 1002, COMP 1603, ECON 1002, FOUN 1301, COMP 1602, COMP 2602, COMP 2605, SOCI 1005, COMP 2603, COMP 2604, COMP 2606, MGMT 2008, MKTG 2001, COMP 2601, MATH 2250, COMP 2611, COMP 3605, MGMT 2026, MGMT 3032, FOUN 1105, INFO 3606, INFO 3611, MGMT 3035, MGMT 3307, FSTF 2000, FSTF 3000, MGMT 3095
+Total Credits: 96 /93
+
+Level 1 Core Status : 12/12
+COMP 1602 3.00  71 B+ 2022/2023 Summer
+COMP 1603 3.00  50 C  2022/2023 Semester II
+COMP 1601 3.00  57 C+ 2022/2023 Semester I
+COMP 1600 3.00  70 B+ 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+SOCI 1005 3.00  80 A  2023/2024 Semester I
+ECON 1002 3.00  64 B- 2022/2023 Semester II
+ACCT 1002 3.00  67 B  2022/2023 Semester II
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+MGMT 1001 3.00  76 A- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1105 3.00  83 A  2024/2025 Semester II
+FOUN 1301 3.00  52 C  2022/2023 Semester II
+FOUN 1101 3.00  65 B  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP) Status : 18/18
+COMP 2611 3.00  57 C+ 2024/2025 Semester I
+COMP 2601 3.00  69 B  2023/2024 Summer
+COMP 2604 3.00  56 C+ 2023/2024 Semester II
+COMP 2603 3.00  68 B  2023/2024 Semester II
+COMP 2605 3.00  52 C  2023/2024 Semester I
+COMP 2602 3.00  67 B  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3611 3.00  98 A+ 2024/2025 Semester II
+INFO 3606 3.00  93 A+ 2024/2025 Semester II
+COMP 3605 3.00  70 B+ 2024/2025 Semester I
+MATH 2250 3.00  59 C+ 2023/2024 Summer
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+MGMT 3095 3.00  75 A- 2024/2025 Summer
+FSTF 3000 3.00  83 A  2024/2025 Summer
+FSTF 2000 3.00  83 A  2024/2025 Summer
+MGMT 3307 3.00  78 A- 2024/2025 Semester II
+MGMT 3035 3.00  72 B+ 2024/2025 Semester II
+MGMT 3032 3.00  73 B+ 2024/2025 Semester I
+MGMT 2026 3.00  65 B  2024/2025 Semester I
+MKTG 2001 3.00  70 B+ 2023/2024 Semester II
+MGMT 2008 3.00  67 B  2023/2024 Semester II
+COMP 2606 3.00  62 B- 2023/2024 Semester II
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+ECON 1001 3.00

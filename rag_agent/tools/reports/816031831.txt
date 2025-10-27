@@ -1,0 +1,69 @@
+816031831
+Mathematics
+Admit term: 2021/2022 Semester I
+Page #: 207
+GPA: 2.39
+Last Cumm. GPA: 2.67
+
+Courses passed in grid order, BIOL 1262, BIOL 1263, CHEM 1066, FOUN 1101, BIOL 1362, BIOL 1364, CHEM 1067, CHEM 1068, CHEM 1070, CHEM 2370, CHEM 2470, CHEM 2672, MATH 1142, MATH 1152, MATH 1194, CHEM 2673, CHEM 3370, FOUN 1105, MATH 1141, MATH 1151, FOUN 1301, CHEM 2170, CHEM 2270, MATH 2270, MATH 2271, MATH 2272, MATH 2274
+Total Credits: 79 /93
+
+Level 1 Core Status : 13/13
+MATH 1151 3.00  69 B  2023/2024 Semester II
+MATH 1141 3.00  63 B- 2023/2024 Semester II
+MATH 1152 3.00  77 A- 2023/2024 Semester I
+MATH 1142 3.00  56 C+ 2023/2024 Semester I
+MATH 1194 1.00  56 C+ 2023/2024 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 12/11
+CHEM 1070 3.00  84 A  2022/2023 Semester II
+CHEM 1068 3.00  54 C  2022/2023 Semester II
+CHEM 1067 3.00  63 B- 2022/2023 Semester II
+BIOL 1364 3.00  68 B  2022/2023 Semester II
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  52 C  2023/2024 Summer
+FOUN 1105 3.00  83 A  2023/2024 Semester II
+FOUN 1101 3.00  62 B- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (MATH) Status : 12/24
+MATH 2274 3.00  72 B+ 2024/2025 Summer
+MATH 2272 3.00  68 B  2024/2025 Semester II
+MATH 2271 3.00  60 B- 2024/2025 Semester II
+MATH 2270 3.00  63 B- 2024/2025 Semester I
+
+Outstanding credits: 12 FROM 
+MATH 2273
+MATH 2276
+MATH 2275
+MATH 2277
+
+Advanced Core (ANY MATH 3***) Status : 0/6
+
+Outstanding credits: 6 FROM 
+MATH ANY_LVL3
+
+Advanced Electives (Other) Status : 21/30
+CHEM 2270 3.00  52 C  2024/2025 Semester I
+CHEM 2170 3.00  50 C  2024/2025 Semester I
+CHEM 3370 3.00  56 C+ 2023/2024 Semester II
+CHEM 2673 3.00  70 B+ 2023/2024 Semester II
+CHEM 2672 3.00  78 A- 2023/2024 Semester I
+CHEM 2470 3.00  60 B- 2023/2024 Semester I
+CHEM 2370 3.00  63 B- 2023/2024 Semester I
+
+Outstanding credits: 9 FROM 
+ANY ANY_ADV
+
+
+Extra Courses: 
+BIOL 1362 3.00
+CHEM 1066 3.00
+BIOL 1263 3.00
+BIOL 1262 3.00

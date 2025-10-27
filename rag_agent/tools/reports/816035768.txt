@@ -1,0 +1,68 @@
+816035768
+Information Technology
+Admit term: 2022/2023 Semester I
+Page #: 9
+GPA: 3.06
+Last Cumm. GPA: 2.67
+
+Courses passed in grid order, COMP 1601, FOUN 1101, INFO 1600, MATH 1115, FOUN 1301, INFO 1601, ACCT 1002, COMP 2605, INFO 2603, INFO 2605, ACCT 1003, INFO 2600, INFO 2602, MGMT 1001, COMP 1602, MGMT 3056, ACCT 2014, COMP 3603, INFO 2601, INFO 3600, INFO 3601, INFO 2604, INFO 3602, INFO 3604, INFO 3606, INFO 3608, INFO 3611, FOUN 1105, FSTF 2000, FSTF 3000, MGMT 3095
+Total Credits: 93 /93
+
+Level 1 Core Status : 12/12
+COMP 1602 3.00  63 B- 2023/2024 Summer
+INFO 1601 3.00  75 A- 2022/2023 Semester II
+INFO 1600 3.00  52 C  2022/2023 Semester I
+COMP 1601 3.00  50 C  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+MGMT 1001 3.00  56 C+ 2023/2024 Semester II
+ACCT 1003 3.00  50 C  2023/2024 Semester II
+ACCT 1002 3.00  80 A  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+MATH 1115 3.00  65 B  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1105 3.00  63 B- 2024/2025 Summer
+FOUN 1301 3.00  50 C  2022/2023 Semester II
+FOUN 1101 3.00  68 B  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (INFO) Status : 18/18
+INFO 2604 3.00  71 B+ 2024/2025 Semester II
+INFO 2601 3.00  83 A  2024/2025 Semester I
+INFO 2602 3.00  70 B+ 2023/2024 Semester II
+INFO 2600 3.00  67 B  2023/2024 Semester II
+INFO 2603 3.00  67 B  2023/2024 Semester I
+COMP 2605 3.00  50 C  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3611 3.00  95 A+ 2024/2025 Semester II
+INFO 3608 3.00  80 A  2024/2025 Semester II
+INFO 3606 3.00  83 A  2024/2025 Semester II
+INFO 3604 3.00  91 A+ 2024/2025 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+MGMT 3095 3.00  60 B- 2024/2025 Summer
+FSTF 3000 3.00  81 A  2024/2025 Summer
+FSTF 2000 3.00  75 A- 2024/2025 Summer
+INFO 3602 3.00  78 A- 2024/2025 Semester II
+INFO 3601 3.00  55 C+ 2024/2025 Semester I
+INFO 3600 3.00  60 B- 2024/2025 Semester I
+COMP 3603 3.00  70 B+ 2024/2025 Semester I
+ACCT 2014 3.00  54 C  2024/2025 Semester I
+MGMT 3056 3.00  52 C  2023/2024 Summer
+INFO 2605 3.00  60 B- 2023/2024 Semester I
+
+Outstanding credits: 0

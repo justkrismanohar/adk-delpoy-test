@@ -1,0 +1,70 @@
+816039334
+Computer Science
+Admit term: 2023/2024 Semester I
+Page #: 110
+GPA: 2.93
+Last Cumm. GPA: 2.84
+
+Courses passed in grid order, COMP 1600, COMP 1601, GEND 1103, JAPA 1007, PSYC 1001, FOUN 1105, FREN 1009, MGMT 1001, COMP 1602, MATH 2250, PSYC 2004, PSYC 2011, PSYC 2012, COMP 1604, COMP 2603, COMP 2604, COMP 2606, PSYC 2003, PSYC 2007, COMP 2601, COMP 2605
+Total Credits: 63 /93
+
+Level 1 Core Status : 9/12
+COMP 1602 3.00  84 A  2023/2024 Summer
+COMP 1601 3.00  55 C+ 2023/2024 Semester I
+COMP 1600 3.00  50 C  2023/2024 Semester I
+
+Outstanding credits: 3 FROM 
+COMP 1603
+
+Level 1 Electives Status : 9/9
+COMP 1604 3.00  76 A- 2024/2025 Semester II
+MGMT 1001 3.00  62 B- 2023/2024 Semester II
+FREN 1009 3.00  79 A- 2023/2024 Semester II
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+PSYC 1001 3.00  60 B- 2023/2024 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 3/9
+FOUN 1105 3.00  65 B  2023/2024 Semester II
+
+Outstanding credits: 6 FROM 
+FOUN 1101
+FOUN 1301
+
+Advanced Core (COMP) Status : 12/18
+COMP 2605 3.00  64 B- 2024/2025 Summer
+COMP 2601 3.00  77 A- 2024/2025 Summer
+COMP 2604 3.00  59 C+ 2024/2025 Semester II
+COMP 2603 3.00  53 C  2024/2025 Semester II
+
+Outstanding credits: 6 FROM 
+COMP 2602
+COMP 2611
+
+Advanced Electives (COMP, INFO, or MATH) Status : 6/12
+COMP 2606 3.00  66 B  2024/2025 Semester II
+MATH 2250 3.00  63 B- 2024/2025 Semester I
+
+Outstanding credits: 6 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 15/30
+PSYC 2007 3.00  66 B  2024/2025 Semester II
+PSYC 2003 3.00  72 B+ 2024/2025 Semester II
+PSYC 2012 3.00  75 A- 2024/2025 Semester I
+PSYC 2011 3.00  70 B+ 2024/2025 Semester I
+PSYC 2004 3.00  76 A- 2024/2025 Semester I
+
+Outstanding credits: 15 FROM 
+ANY ANY_ADV
+
+
+Extra Courses: 
+JAPA 1007 3.00
+GEND 1103 3.00

@@ -1,0 +1,60 @@
+816002598
+Information Technology
+Admit term: 2024/2025 Semester II
+Page #: 390
+GPA: 1.7
+Last Cumm. GPA: 1.76
+
+Courses passed in grid order, ACCT 1002, COMP 1601, FOUN 1101, FOUN 1105, HUEC 1007, INFO 1600, INFO 1601, INFO 2603, MGMT 1001, MKTG 2001
+Total Credits: 30 /93
+
+Level 1 Core Status : 9/12
+INFO 1601 3.00   0 EC 2024/2025 Semester II
+INFO 1600 3.00   0 EC 2024/2025 Semester II
+COMP 1601 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 3 FROM 
+COMP 1602
+
+Level 1 Electives Status : 9/9
+MGMT 1001 3.00   0 EC 2024/2025 Semester II
+HUEC 1007 3.00   0 EC 2024/2025 Semester II
+ACCT 1002 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 0/3
+
+Outstanding credits: 3 FROM 
+MATH 1115
+ANY ANY_LVL1
+
+Foundations Status : 6/9
+FOUN 1105 3.00   0 EC 2024/2025 Semester II
+FOUN 1101 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 3 FROM 
+FOUN 1301
+
+Advanced Core (INFO) Status : 3/18
+INFO 2603 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 15 FROM 
+COMP 2605
+INFO 2600
+INFO 2601
+INFO 2602
+INFO 2604
+
+Advanced Electives (COMP, INFO, or MATH) Status : 0/12
+
+Outstanding credits: 12 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 3/30
+MKTG 2001 3.00   0 EC 2024/2025 Semester II
+
+Outstanding credits: 27 FROM 
+ANY ANY_ADV

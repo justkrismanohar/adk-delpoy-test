@@ -1,0 +1,68 @@
+816031678
+Computer Science
+Admit term: 2021/2022 Semester I
+Page #: 306
+GPA: 2.65
+Last Cumm. GPA: 2.71
+
+Courses passed in grid order, COCR 1034, FOUN 1101, PSYC 1001, COMP 1602, COMP 1603, GOVT 1001, INFO 1601, COMP 1600, COMP 1601, COMS 2001, GOVT 3021, COMP 2603, COMP 2604, FOUN 1105, GOVT 2015, COMS 2101, COMP 2606, COMS 2002, COMS 2102, GOVT 3054, COMS 2302, COMP 2602, COMP 2605, COMP 2611, COMP 3607, FOUN 1301, INFO 2602, INFO 3606, INFO 3608, INFO 3611, COMP 2601
+Total Credits: 93 /93
+
+Level 1 Core Status : 12/12
+COMP 1601 3.00  66 B  2021/2022 Summer
+COMP 1600 3.00  60 B- 2021/2022 Summer
+COMP 1603 3.00  78 A- 2021/2022 Semester II
+COMP 1602 3.00  50 C  2021/2022 Semester II
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+INFO 1601 3.00  95 A+ 2021/2022 Semester II
+GOVT 1001 3.00  68 B  2021/2022 Semester II
+PSYC 1001 3.00  65 B  2021/2022 Semester I
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+COCR 1034 3.00  60 P  2021/2022 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  61 B- 2024/2025 Semester II
+FOUN 1105 3.00  68 B  2022/2023 Semester II
+FOUN 1101 3.00  66 B  2021/2022 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP) Status : 18/18
+COMP 2601 3.00  67 B  2024/2025 Summer
+COMP 2611 3.00  53 C  2024/2025 Semester I
+COMP 2605 3.00  55 C+ 2024/2025 Semester I
+COMP 2602 3.00  50 C  2024/2025 Semester I
+COMP 2604 3.00  50 C  2022/2023 Semester II
+COMP 2603 3.00  53 C  2022/2023 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3611 3.00  94 A+ 2024/2025 Semester II
+INFO 3608 3.00  80 A  2024/2025 Semester II
+INFO 3606 3.00  87 A  2024/2025 Semester II
+INFO 2602 3.00  60 B- 2024/2025 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+COMP 3607 3.00  68 B  2024/2025 Semester I
+COMS 2302 3.00  78 A- 2023/2024 Summer
+GOVT 3054 3.00  52 C  2023/2024 Semester II
+COMS 2102 3.00  82 A  2023/2024 Semester II
+COMS 2002 3.00  61 B- 2023/2024 Semester II
+COMP 2606 3.00  61 B- 2023/2024 Semester II
+COMS 2101 3.00  82 A  2023/2024 Semester I
+GOVT 2015 3.00  65 B  2022/2023 Semester II
+GOVT 3021 3.00  57 C+ 2022/2023 Semester I
+COMS 2001 3.00  50 C  2022/2023 Semester I
+
+Outstanding credits: 0

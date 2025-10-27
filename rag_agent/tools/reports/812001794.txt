@@ -1,0 +1,71 @@
+812001794
+Information Technology
+Admit term: 2021/2022 Semester I
+Page #: 184
+GPA: 3.03
+Last Cumm. GPA: 2.21
+
+Courses passed in grid order, COMP 1601, COMP 2601, COMP 2605, INFO 1600, INFO 2601, INFO 2603, COMP 1600, COMP 1602, COMP 1603, COMP 1604, COMP 2603, INFO 1601, INFO 2600, INFO 3606, INFO 3610, INFO 2605, INFO 3600, INFO 3601, MATH 2250, COMP 2606, INFO 2602, INFO 2604, COMP 3603, COMP 3605, FOUN 1101, INFO 3602, INFO 3608, INFO 3611, COCR 1036, FOUN 1105, FOUN 1301
+Total Credits: 96 /93
+
+Level 1 Core Status : 12/12
+INFO 1601 3.00   0 EC 2021/2022 Semester II
+COMP 1602 3.00   0 EC 2021/2022 Semester II
+INFO 1600 3.00   0 EC 2021/2022 Semester I
+COMP 1601 3.00   0 EC 2021/2022 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+COCR 1036 3.00  90 P  2024/2025 Summer
+COMP 1604 3.00   0 EC 2021/2022 Semester II
+COMP 1603 3.00  64 B- 2021/2022 Semester II
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+COMP 1600 3.00   0 EC 2021/2022 Semester II
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  62 B- 2024/2025 Summer
+FOUN 1105 3.00  83 A  2024/2025 Summer
+FOUN 1101 3.00   0 EC 2023/2024 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (INFO) Status : 18/18
+INFO 2604 3.00  70 B+ 2022/2023 Semester II
+INFO 2602 3.00  57 C+ 2022/2023 Semester II
+INFO 2600 3.00  74 B+ 2021/2022 Semester II
+INFO 2603 3.00  68 B  2021/2022 Semester I
+INFO 2601 3.00  55 C+ 2021/2022 Semester I
+COMP 2605 3.00  79 A- 2021/2022 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3610 6.00  90 A+ 2021/2022 Summer
+INFO 3611 3.00  90 A+ 2024/2025 Semester II
+INFO 3608 3.00  81 A  2024/2025 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+INFO 3602 3.00  63 B- 2024/2025 Semester II
+COMP 3605 3.00  61 B- 2023/2024 Semester I
+COMP 3603 3.00  65 B  2023/2024 Semester I
+COMP 2606 3.00  56 C+ 2022/2023 Semester II
+MATH 2250 3.00  62 B- 2022/2023 Semester I
+INFO 3601 3.00  72 B+ 2022/2023 Semester I
+INFO 3600 3.00  75 A- 2022/2023 Semester I
+INFO 2605 3.00  52 C  2022/2023 Semester I
+INFO 3606 3.00  96 A+ 2021/2022 Semester II
+COMP 2603 3.00   0 EC 2021/2022 Semester II
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+COMP 2601 3.00

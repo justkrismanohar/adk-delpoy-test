@@ -1,0 +1,68 @@
+807002469
+Mathematics
+Admit term: 2022/2023 Semester I
+Page #: 379
+GPA: 3.24
+Last Cumm. GPA: 3.09
+
+Courses passed in grid order, COCR 1058, MATH 1142, MATH 1151, MATH 1152, MATH 1194, PHYS 1001, MATH 1141, MATH 2271, MATH 2277, PHYS 1224, MATH 2270, MATH 2273, MATH 2276, PHYS 1221, PHYS 1222, MATH 2272, MATH 3401, PHYS 1223, PHYS 2153, FOUN 1105, PHYS 2152, MATH 3275, PHYS 2150, PHYS 2151, PHYS 3151, PHYS 2155, FOUN 1101, PHYS 3150
+Total Credits: 81 /93
+
+Level 1 Core Status : 13/13
+MATH 1141 3.00   0 EC 2022/2023 Semester II
+MATH 1152 3.00   0 EC 2022/2023 Semester I
+MATH 1151 3.00   0 EC 2022/2023 Semester I
+MATH 1142 3.00   0 EC 2022/2023 Semester I
+MATH 1194 1.00  87 A  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 12/11
+PHYS 1223 3.00  73 B+ 2023/2024 Semester II
+PHYS 1222 3.00  70 B+ 2023/2024 Semester I
+PHYS 1221 3.00  77 A- 2023/2024 Semester I
+PHYS 1224 3.00  60 B- 2022/2023 Semester II
+
+Outstanding credits: 0
+
+Foundations Status : 6/9
+FOUN 1101 3.00  74 B+ 2024/2025 Summer
+FOUN 1105 3.00  77 A- 2023/2024 Summer
+
+Outstanding credits: 3 FROM 
+FOUN 1301
+
+Advanced Core (MATH) Status : 18/24
+MATH 2272 3.00  79 A- 2023/2024 Semester II
+MATH 2276 3.00  68 B  2023/2024 Semester I
+MATH 2273 3.00  72 B+ 2023/2024 Semester I
+MATH 2270 3.00  84 A  2022/2023 Summer
+MATH 2277 3.00  55 C+ 2022/2023 Semester II
+MATH 2271 3.00  68 B  2022/2023 Semester II
+
+Outstanding credits: 6 FROM 
+MATH 2274
+MATH 2275
+
+Advanced Core (ANY MATH 3***) Status : 6/6
+MATH 3275 3.00  68 B  2024/2025 Semester I
+MATH 3401 3.00  73 B+ 2023/2024 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 21/30
+PHYS 3150 3.00  63 B- 2024/2025 Summer
+PHYS 2155 3.00  79 A- 2024/2025 Semester II
+PHYS 3151 3.00  64 B- 2024/2025 Semester II
+PHYS 2151 3.00  78 A- 2024/2025 Semester II
+PHYS 2150 3.00  83 A  2024/2025 Semester I
+PHYS 2152 3.00  85 A  2023/2024 Summer
+PHYS 2153 3.00  77 A- 2023/2024 Semester II
+
+Outstanding credits: 9 FROM 
+ANY ANY_ADV
+
+
+Extra Courses: 
+PHYS 1001 3.00
+COCR 1058 2.00

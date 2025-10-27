@@ -1,0 +1,60 @@
+816003014
+Computer Science
+Admit term: 2022/2023 Semester I
+Page #: 317
+GPA: 1.73
+Last Cumm. GPA: 2.15
+
+Courses passed in grid order, FOUN 1101, INFO 1600, FOUN 1105, INFO 1601, ACCT 1002, COMP 1600, COMP 1601, ACCT 1003, FOUN 1301, MGMT 2021, ACCT 2025, COMP 1603
+Total Credits: 36 /93
+
+Level 1 Core Status : 9/12
+COMP 1603 3.00  55 C+ 2024/2025 Summer
+COMP 1601 3.00  55 C+ 2022/2023 Summer
+COMP 1600 3.00  56 C+ 2022/2023 Summer
+
+Outstanding credits: 3 FROM 
+COMP 1602
+
+Level 1 Electives Status : 9/9
+ACCT 1003 3.00  88 A  2023/2024 Semester I
+ACCT 1002 3.00  62 B- 2022/2023 Summer
+INFO 1601 3.00  54 C  2022/2023 Semester II
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+INFO 1600 3.00  68 B  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  58 C+ 2023/2024 Semester II
+FOUN 1105 3.00  79 A- 2022/2023 Semester II
+FOUN 1101 3.00  50 C  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP) Status : 0/18
+
+Outstanding credits: 18 FROM 
+COMP 2601
+COMP 2602
+COMP 2603
+COMP 2604
+COMP 2605
+COMP 2611
+
+Advanced Electives (COMP, INFO, or MATH) Status : 0/12
+
+Outstanding credits: 12 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+MATH ANY_ADV
+
+Advanced Electives (Other) Status : 6/30
+ACCT 2025 3.00  73 B+ 2024/2025 Semester II
+MGMT 2021 3.00  75 A- 2023/2024 Semester II
+
+Outstanding credits: 24 FROM 
+ANY ANY_ADV

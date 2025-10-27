@@ -1,0 +1,62 @@
+816026154
+Computer Science
+Admit term: 2020/2021 Semester I
+Page #: 156
+GPA: 1.74
+Last Cumm. GPA: 2.05
+
+Courses passed in grid order, COMP 1600, FOUN 1101, MATH 1142, MATH 1152, ACCT 1002, COMP 1602, FOUN 1105, COMP 1601, FOUN 1301, COMP 2605, INFO 1600, COMP 2604, INFO 2604, INFO 3606, INFO 3611, COMP 1603, COMP 2602, INFO 3600, COMP 2603, COMP 2606, COMP 3603, COMP 3613
+Total Credits: 66 /93
+
+Level 1 Core Status : 12/12
+COMP 1603 3.00  79 A- 2021/2022 Summer
+COMP 1601 3.00  95 A+ 2020/2021 Summer
+COMP 1602 3.00  61 B- 2020/2021 Semester II
+COMP 1600 3.00  70 B+ 2020/2021 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+INFO 1600 3.00  56 C+ 2021/2022 Semester I
+ACCT 1002 3.00  79 A- 2020/2021 Semester II
+MATH 1152 3.00  68 B  2020/2021 Semester I
+
+Outstanding credits: 0
+
+Level 1 Elective - Math 1115 Status : 3/3
+MATH 1142 3.00  67 B  2020/2021 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1301 3.00  86 A  2020/2021 Summer
+FOUN 1105 3.00  50 C  2020/2021 Semester II
+FOUN 1101 3.00  65 B  2020/2021 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (COMP) Status : 12/18
+COMP 2603 3.00  50 C  2023/2024 Semester II
+COMP 2602 3.00  55 C+ 2022/2023 Semester I
+COMP 2604 3.00  53 C  2021/2022 Semester II
+COMP 2605 3.00  73 B+ 2021/2022 Semester I
+
+Outstanding credits: 6 FROM 
+COMP 2601
+COMP 2611
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+COMP 3613 3.00  72 B+ 2024/2025 Semester I
+COMP 3603 3.00  50 C  2024/2025 Semester I
+COMP 2606 3.00  60 B- 2023/2024 Semester II
+INFO 3600 3.00  51 C  2022/2023 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 9/30
+INFO 3611 3.00  71 B+ 2021/2022 Semester II
+INFO 3606 3.00  73 B+ 2021/2022 Semester II
+INFO 2604 3.00  63 B- 2021/2022 Semester II
+
+Outstanding credits: 21 FROM 
+ANY ANY_ADV

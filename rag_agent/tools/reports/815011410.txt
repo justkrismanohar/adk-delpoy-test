@@ -1,0 +1,58 @@
+815011410
+Mathematics
+Admit term: 2023/2024 Semester II
+Page #: 324
+GPA: 1.53
+Last Cumm. GPA: 1.71
+
+Courses passed in grid order, FOUN 1101, FOUN 1301, MATH 1141, MATH 1142, MATH 1151, MATH 1152, MATH 2272, PHYS 1221, PHYS 1222, PHYS 1223, PHYS 1224, MATH 2275, MATH 2277, MATH 2273, MATH 3540, PHYS 3151, FOUN 1105, PHYS 3150
+Total Credits: 54 /93
+
+Level 1 Core Status : 12/13
+MATH 1152 3.00   0 EC 2023/2024 Semester II
+MATH 1151 3.00   0 EC 2023/2024 Semester II
+MATH 1142 3.00   0 EC 2023/2024 Semester II
+MATH 1141 3.00   0 EC 2023/2024 Semester II
+
+Outstanding credits: 1 FROM 
+MATH 1194
+
+Level 1 Electives Status : 12/11
+PHYS 1224 3.00   0 EC 2023/2024 Semester II
+PHYS 1223 3.00   0 EC 2023/2024 Semester II
+PHYS 1222 3.00   0 EC 2023/2024 Semester II
+PHYS 1221 3.00   0 EC 2023/2024 Semester II
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1105 3.00  51 C  2024/2025 Summer
+FOUN 1301 3.00   0 EC 2023/2024 Semester II
+FOUN 1101 3.00   0 EC 2023/2024 Semester II
+
+Outstanding credits: 0
+
+Advanced Core (MATH) Status : 12/24
+MATH 2273 3.00  56 C+ 2024/2025 Semester I
+MATH 2277 3.00  50 C  2023/2024 Summer
+MATH 2275 3.00  50 C  2023/2024 Summer
+MATH 2272 3.00  60 B- 2023/2024 Semester II
+
+Outstanding credits: 12 FROM 
+MATH 2270
+MATH 2274
+MATH 2276
+MATH 2271
+
+Advanced Core (ANY MATH 3***) Status : 3/6
+MATH 3540 3.00  50 C  2024/2025 Semester I
+
+Outstanding credits: 3 FROM 
+MATH ANY_LVL3
+
+Advanced Electives (Other) Status : 6/30
+PHYS 3150 3.00  53 C  2024/2025 Summer
+PHYS 3151 3.00  55 C+ 2024/2025 Semester II
+
+Outstanding credits: 24 FROM 
+ANY ANY_ADV

@@ -15,6 +15,8 @@ from .utils import (
     set_current_corpus,
 )
 
+from .get_student_report import get_student_report
+
 __all__ = [
     "add_data",
     "create_corpus",
@@ -26,4 +28,5 @@ __all__ = [
     "check_corpus_exists",
     "get_corpus_resource_name",
     "set_current_corpus",
+    "get_student_report",
 ]

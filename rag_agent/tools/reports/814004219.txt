@@ -1,0 +1,74 @@
+814004219
+Information Technology
+Admit term: 2014/2015 Semester I
+Page #: 247
+GPA: 2.72
+Last Cumm. GPA: 2.48
+
+Courses passed in grid order, INFO 1500, INFO 1501, INFO 1502, INFO 1503, COMP 1601, FOUN 1101, FOUN 1301, FOUN 1105, INFO 2600, INFO 2601, INFO 2605, INFO 2604, COCR 1013, COMP 2605, INFO 2603, COMP 1602, INFO 2602, INFO 3608, INFO 3605, MGMT 1001, ACCT 1002, INFO 3606, MGMT 3307, MGMT 2008, MKTG 2001, LEAD 2000, MGMT 2026, MGMT 3024, MGMT 3035, MGMT 3056, MGMT 2021, MGMT 3017
+Total Credits: 96 /93
+
+Level 1 Core Status : 6/12
+COMP 1602 3.00  51 C  2021/2022 Semester II
+COMP 1601 3.00  70 B+ 2019/2020 Semester I
+
+Outstanding credits: 6 FROM 
+INFO 1600
+INFO 1601
+
+Level 1 Electives Status : 9/9
+ACCT 1002 3.00  80 A  2022/2023 Semester II
+MGMT 1001 3.00  66 B  2022/2023 Semester I
+COCR 1013 3.00  68 P  2021/2022 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+INFO 1503 3.00  51 C  2014/2015 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 9/9
+FOUN 1105 3.00  66 B  2019/2020 Semester II
+FOUN 1301 3.00  53 C  2019/2020 Semester I
+FOUN 1101 3.00  64 B- 2019/2020 Semester I
+
+Outstanding credits: 0
+
+Advanced Core (INFO) Status : 18/18
+INFO 2602 3.00  62 B- 2021/2022 Semester II
+INFO 2603 3.00  76 A- 2021/2022 Semester I
+COMP 2605 3.00  64 B- 2021/2022 Semester I
+INFO 2604 3.00  65 B  2020/2021 Semester II
+INFO 2601 3.00  70 B+ 2020/2021 Semester I
+INFO 2600 3.00  62 B- 2019/2020 Semester II
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3606 3.00  67 B  2022/2023 Semester II
+INFO 3605 3.00  60 B- 2022/2023 Semester I
+INFO 3608 3.00  89 A  2021/2022 Semester II
+INFO 2605 3.00  62 B- 2020/2021 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+MGMT 3017 3.00  64 B- 2024/2025 Summer
+MGMT 2021 3.00  61 B- 2024/2025 Summer
+MGMT 3056 3.00  52 C  2024/2025 Semester II
+MGMT 3035 3.00  75 A- 2024/2025 Semester II
+MGMT 3024 3.00  60 B- 2024/2025 Semester II
+MGMT 2026 3.00  70 B+ 2024/2025 Semester I
+LEAD 2000 3.00  75 A- 2024/2025 Semester I
+MKTG 2001 3.00  65 B  2023/2024 Summer
+MGMT 2008 3.00  73 B+ 2023/2024 Semester II
+MGMT 3307 3.00  66 B  2022/2023 Semester II
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+INFO 1502 3.00
+INFO 1501 3.00
+INFO 1500 3.00

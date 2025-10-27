@@ -1,0 +1,61 @@
+816022259
+Computer Science (Special)
+Admit term: 2024/2025 Semester I
+Page #: 3
+GPA: 0
+Last Cumm. GPA: 2.63
+
+Courses passed in grid order, COMP 1600, COMP 1601, FOUN 1101, INFO 1600, PSYC 1001, SPAN 1007, COMP 1604, FOUN 1301
+Total Credits: 24 /93
+
+Level 1 Core Status : 12/21
+COMP 1604 3.00  50 C  2024/2025 Semester II
+INFO 1600 3.00  58 C+ 2024/2025 Semester I
+COMP 1601 3.00  67 B  2024/2025 Semester I
+COMP 1600 3.00  75 A- 2024/2025 Semester I
+
+Outstanding credits: 9 FROM 
+COMP 1602
+COMP 1603
+INFO 1601
+
+Level 1 Core - Math 1115 Status : 3/3
+SPAN 1007 3.00   0 EX 2024/2025 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 6/9
+FOUN 1301 3.00  57 C+ 2024/2025 Semester II
+FOUN 1101 3.00  53 C  2024/2025 Semester I
+
+Outstanding credits: 3 FROM 
+FOUN 1105
+
+Advanced Core (COMP) Status : 0/45
+
+Outstanding credits: 45 FROM 
+COMP 2601
+COMP 2602
+COMP 2603
+COMP 2604
+COMP 2605
+COMP 2606
+COMP 2611
+INFO 2602
+INFO 2604
+COMP 3601
+COMP 3602
+COMP 3603
+INFO 3604
+COMP 3613
+MATH 2250
+
+Advanced Electives (COMP or INFO) Status : 0/15
+
+Outstanding credits: 15 FROM 
+COMP ANY_ADV
+INFO ANY_ADV
+
+
+Extra Courses: 
+PSYC 1001 3.00

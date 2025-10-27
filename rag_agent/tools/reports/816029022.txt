@@ -1,0 +1,72 @@
+816029022
+Information Technology
+Admit term: 2022/2023 Semester I
+Page #: 71
+GPA: 2.99
+Last Cumm. GPA: 2.76
+
+Courses passed in grid order, COCR 1013, FOUN 1101, INFO 1600, MATH 1115, FILM 1101, FOUN 1301, INFO 1601, COMP 1601, COMP 1602, COMP 2605, INFO 2603, COCR 1034, INFO 2600, INFO 2602, INFO 2604, INFO 3611, INFO 2601, INFO 2605, INFO 3600, INFO 3601, TOUR 3003, TOUR 3005, INFO 3606, MGMT 1001, TOUR 2001, TOUR 3004, TOUR 3008, HUEC 2009, MGMT 3035, MGMT 3056, MGMT 3095
+Total Credits: 93 /93
+
+Level 1 Core Status : 12/12
+COMP 1602 3.00  60 B- 2022/2023 Summer
+COMP 1601 3.00  50 C  2022/2023 Summer
+INFO 1601 3.00  62 B- 2022/2023 Semester II
+INFO 1600 3.00  64 B- 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Level 1 Electives Status : 9/9
+MGMT 1001 3.00  75 A- 2024/2025 Semester II
+COCR 1034 3.00  83 P  2023/2024 Semester II
+FILM 1101 3.00  55 C+ 2022/2023 Semester II
+
+Outstanding credits: 0
+
+Level 1 Electives - Math 1115 Status : 3/3
+MATH 1115 3.00   0 EX 2022/2023 Semester I
+
+Outstanding credits: 0
+
+Foundations Status : 6/9
+FOUN 1301 3.00  58 C+ 2022/2023 Semester II
+FOUN 1101 3.00  60 B- 2022/2023 Semester I
+
+Outstanding credits: 3 FROM 
+FOUN 1105
+
+Advanced Core (INFO) Status : 18/18
+INFO 2601 3.00  77 A- 2024/2025 Semester I
+INFO 2604 3.00  55 C+ 2023/2024 Semester II
+INFO 2602 3.00  86 A  2023/2024 Semester II
+INFO 2600 3.00  63 B- 2023/2024 Semester II
+INFO 2603 3.00  75 A- 2023/2024 Semester I
+COMP 2605 3.00  50 C  2023/2024 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (COMP, INFO, or MATH) Status : 12/12
+INFO 3606 3.00  89 A  2024/2025 Semester II
+INFO 3601 3.00  61 B- 2024/2025 Semester I
+INFO 3600 3.00  51 C  2024/2025 Semester I
+INFO 2605 3.00  68 B  2024/2025 Semester I
+
+Outstanding credits: 0
+
+Advanced Electives (Other) Status : 30/30
+MGMT 3095 3.00  76 A- 2024/2025 Summer
+MGMT 3056 3.00  53 C  2024/2025 Summer
+MGMT 3035 3.00  70 B+ 2024/2025 Summer
+HUEC 2009 3.00  76 A- 2024/2025 Summer
+TOUR 3008 3.00  65 B  2024/2025 Semester II
+TOUR 3004 3.00  69 B  2024/2025 Semester II
+TOUR 2001 3.00  80 A  2024/2025 Semester II
+TOUR 3005 3.00  59 C+ 2024/2025 Semester I
+TOUR 3003 3.00  59 C+ 2024/2025 Semester I
+INFO 3611 3.00  75 A- 2023/2024 Semester II
+
+Outstanding credits: 0
+
+
+Extra Courses: 
+COCR 1013 3.00
